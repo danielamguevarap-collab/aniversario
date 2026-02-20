@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dani & Evel</title>
+
+<style>
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+h1 {
+  color: #4da6ff;
+  font-size: 3em;
+  margin: 20px 0;
+}
+
+p {
+  font-size: 1.5em;
+  max-width: 800px;
+  line-height: 1.6em;
+}
+
+.small {
+  font-size: 1em;
+  opacity: 0.7;
+  margin-top: 20px;
+}
+
+img {
+  max-width: 80%;
+  max-height: 70vh;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(77,166,255,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+  <source src="bendita.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let music = document.getElementById("music");
+
+document.body.addEventListener("click", function start() {
+    music.play().catch(() => {});
+    document.body.removeEventListener("click", start);
+});
+</script>
+
+<div class="slide active"><h1>DANI & EVEL</h1><p class="small">365 → ∞</p></div>
+
+<div class="slide"><p>Como todo inicio…<br>Nunca imaginé lo que vendría.</p></div>
+
+<div class="slide"><p>Un trabajo.<br>Un trainer de relo.<br>Una historia que parecía casual.</p></div>
+
+<div class="slide"><p>Y míranos ahora.</p></div>
+
+<div class="slide"><p>Desde la primera foto…</p><img src="primerafoto.jpeg"></div>
+
+<div class="slide"><p>Hasta un viaje solos.</p><img src="provenza.jpeg"></div>
+
+<div class="slide"><p>No sé en qué momento dejamos de ser dos personas…</p></div>
+
+<div class="slide"><p>…y nos convertimos en nosotros.</p></div>
+
+<div class="slide"><p>Entre risas.<br>Entre planes.<br>Entre sueños.</p></div>
+
+<div class="slide"><p>Desde nuestra primera salida…</p><img src="galaxy.jpeg"></div>
+
+<div class="slide"><p>Hasta nuestros desayunos semanales.</p><img src="favdesayuno.jpeg"></div>
+
+<div class="slide"><p>Y entre todo eso…</p><h1>te elegí.</h1></div>
+
+<div class="slide"><p>Si recapitulamos…</p></div>
+
+<div class="slide"><img src="primerafoto.jpeg"></div>
+<div class="slide"><img src="14febrero2025.jpeg"></div>
+<div class="slide"><img src="airshowavion.jpeg"></div>
+<div class="slide"><img src="conciertofeid.jpeg"></div>
+<div class="slide"><img src="cumpleanos.jpeg"></div>
+<div class="slide"><img src="neon.jpeg"></div>
+<div class="slide"><img src="airshow.jpeg"></div>
+
+<div class="slide"><h1>2023.</h1><p>Donde todo empezó.</p></div>
+
+<div class="slide"><p>Y sin darnos cuenta…</p></div>
+
+<div class="slide"><img src="14febrero2026.jpeg"></div>
+<div class="slide"><img src="bus.jpeg"></div>
+<div class="slide"><img src="provenza.jpeg"></div>
+<div class="slide"><img src="colombiaenfermos.jpeg"></div>
+<div class="slide"><img src="colombiaguatape.jpeg"></div>
+
+<div class="slide"><h1>2026.</h1><p>Y seguimos aquí.</p></div>
+
+<div class="slide"><p>No fue suerte.<br>No fue coincidencia.</p><h1>Fue decisión.</h1></div>
+
+<div class="slide"><p><strong style="color:#4da6ff">E</strong>ntre todos los caminos que pude tomar…</p></div>
+<div class="slide"><p><strong style="color:#4da6ff">V</strong>olvía a encontrarte en cada plan que imaginaba.</p></div>
+<div class="slide"><p><strong style="color:#4da6ff">E</strong>res la persona con la que ahora visualizo mi futuro.</p></div>
+<div class="slide"><p><strong style="color:#4da6ff">L</strong>o supe cuando entendí que no me veo sin ti.</p></div>
+
+<div class="slide"><h1>Y ahora no me veo sin ti.</h1></div>
+
+<div class="slide"><p>Gracias por ser el hombre que sos.<br>El que me impulsa.<br>El que me reta a crecer.<br>El que me acompaña.</p></div>
+
+<div class="slide"><p>No somos perfectos.<br>Pero elegimos trabajar cada día para ser mejores.<br>Juntos.</p></div>
+
+<div class="slide"><p>Porque entendí que el amor… cuando es real… es bendito.</p><p class="small">11:11</p></div>
+
+<div class="slide"><p>Tal vez son 365 días…<br>Pero cada uno lo he amado.</p></div>
+
+<div class="slide"><p>Y si algún día dudás…</p><h1>Vuelve a ver esto.</h1></div>
+
+<div class="slide"><h1>Si todo volviera a empezar…</h1></div>
+
+<div class="slide"><h1>Te volvería a elegir.</h1><p class="small">Siempre.</p></div>
+
+<div class="slide"><p>Gracias por elegirme todos los días.</p><p class="small">La historia apenas comienza.</p></div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+function nextSlide() {
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+}
+
+setInterval(nextSlide, 3500);
+</script>
+
+</body>
+</html>
